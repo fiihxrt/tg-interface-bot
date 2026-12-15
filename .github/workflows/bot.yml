@@ -1,8 +1,8 @@
 name: interface-bot-backup
 on:
   workflow_dispatch:
-  # schedule:
-  #   - cron: "*/5 * * * *"
+  schedule:
+    - cron: "*/5 * * * *"
 jobs:
   poll:
     runs-on: ubuntu-latest
